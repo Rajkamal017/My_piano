@@ -1,0 +1,75 @@
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box;
+    font-family : serif;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    justify-content: center;
+    margin: 0;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+h3{
+    margin-top: 20px;
+}
+
+.piano {
+    position: relative;
+    display: flex;
+}
+
+.key {
+    border: 1px solid #000;
+    cursor: pointer;
+    outline: none;
+    font-size: 14px;
+    user-select: none;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.white {
+    width: 60px;
+    height: 200px;
+    background: white;
+    z-index: 1;
+    margin: 0 1px;
+}
+
+.black {
+    position: absolute;
+    width: 40px;
+    height: 120px;
+    background: black;
+    color: white;
+    top: 0;
+    z-index: 2;
+    margin-left: -20px;
+}
+
+.black[data-note="C#"] { left: 45px; }
+.black[data-note="D#"] { left: 105px; }
+.black[data-note="F#"] { left: 225px; }
+.black[data-note="G#"] { left: 285px; }
+.black[data-note="A#"] { left: 345px; }
+
+
+.key:active {
+    transform: scaleY(0.98);
+    background: #ddd;
+}
+.black:active {
+    background: #333;
+}
